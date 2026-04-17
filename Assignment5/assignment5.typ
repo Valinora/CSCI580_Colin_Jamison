@@ -18,7 +18,7 @@
 
 = Problem Statement
 
-We have collected data for 10 students in Table 1, each student has 3 attributes (Study Hours, Study Group, and Homework Done) and 1 result (Pass). We compute the Gini Index and the weighted Gini for two levels of data splitting to construct a decision tree.
+Table 1 lists data for 10 students with 3 attributes (Study Hours, Study Group, and Homework Done) and 1 result (Pass). We use the Gini Index and weighted Gini to split the data two levels deep and construct a decision tree.
 
 The Gini Index for a set $S$ with $C$ classes is:
 $ "Gini"(S) = 1 - sum_(i=1)^C p_i^2 $
